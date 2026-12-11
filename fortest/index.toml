@@ -1,0 +1,36 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "90fa5d64abdce6b1b467bb60cfc44f030f55c3d869937deea104c489022aed18"
+metafile = true
+
+[[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "0df6d53e8deb59c9580169fdc156da6ca8dd7e4344c6671b687b98e482ca1f32"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "f6891e71bae72578e96113fb1aa00086f0b3cf0cbfb7cec3a3158a1163653191"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "b347d33f8862defad81f15b01f394a22a9be07b58fa17589919e7f22f6cd0953"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "5c0e98a448107ea40787cad89ca66320d493999b7a4820b2b2c1712f81074aed"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "f81185702b5fa4ceefad5b903b1887eef40fca22eabf3b21a0c665eff63adba9"
+metafile = true
+
+[[files]]
+file = "mods/waystones.pw.toml"
+hash = "f6fc8da5bc8cf36eeac51452267d8206d4e769011e67196cd050c7336b28e8d3"
+metafile = true
