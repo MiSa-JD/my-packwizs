@@ -16,6 +16,11 @@ hash = "b347d33f8862defad81f15b01f394a22a9be07b58fa17589919e7f22f6cd0953"
 metafile = true
 
 [[files]]
+file = "mods/jade.pw.toml"
+hash = "65ed0051a7c9eee422a5fd8cb2836def9332fde13e071bbc0d4978332254d33d"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "5c0e98a448107ea40787cad89ca66320d493999b7a4820b2b2c1712f81074aed"
 metafile = true
